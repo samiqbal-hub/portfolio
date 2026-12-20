@@ -113,10 +113,11 @@ font:13.5px/1.75 ui-monospace,Menlo,Consolas,monospace;color:#e6dcff;transition:
 font:600 12px ui-monospace,monospace;animation:float 6s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-14px) rotate(-2deg)}}
 
-.ticker{position:relative;z-index:2;border-block:1px solid transparent;overflow:hidden;padding:14px 0;margin-top:38px;
+.ticker{position:relative;z-index:2;border-block:1px solid transparent;overflow:hidden;padding:16px 0;margin-top:38px;
 background:linear-gradient(color-mix(in srgb,var(--bg2) 78%,transparent),color-mix(in srgb,var(--bg2) 78%,transparent)) padding-box,var(--grad) border-box;
--webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.ticker .track{display:flex;gap:44px;width:max-content;animation:scroll 28s linear infinite;font:700 14px ui-monospace,monospace}
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent);mask-image:linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent)}
+.ticker .track{display:flex;align-items:center;gap:44px;width:max-content;padding-right:44px;animation:scroll 28s linear infinite;font:700 14px/1.7 ui-monospace,monospace;white-space:nowrap}
+.ticker .track span{flex:0 0 auto;white-space:nowrap;line-height:1.7;padding:2px 0}
 .ticker:hover .track{animation-play-state:paused}
 .ticker span:nth-child(6n+1){color:#a78bfa}.ticker span:nth-child(6n+2){color:#e879f9}
 .ticker span:nth-child(6n+3){color:#22d3ee}.ticker span:nth-child(6n+4){color:#fbbf24}
@@ -427,7 +428,7 @@ h2::after,.timeline::after{transform:none!important}.aurora{opacity:.35}}
 <div class="cert"><div class="ic">🚀</div><h3>AWS Certified DevOps Engineer — Professional</h3></div>
 <div class="cert"><div class="ic">⎈</div><h3>Certified Kubernetes Administrator (CKA)</h3></div>
 <div class="cert"><div class="ic">🏗️</div><h3>HashiCorp Certified: Terraform Associate</h3></div>
-<div class="cert"><div class="ic">🎓</div><h3>B.S. Computer Science</h3><p style="color:var(--mut)">University of the Punjab</p></div>
+<div class="cert"><div class="ic">🎓</div><h3>B.S. Computer Science</h3></div>
 </div>
 </div></section>
 
