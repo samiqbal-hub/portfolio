@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sam Iqbal — Principal Platform & Cloud Reliability Engineer</title>
+<meta name="description" content="Principal Platform & Cloud Reliability Engineer. HIPAA/HITRUST cloud topologies, Kubernetes, clinical AI runtime platforms. 55,000+ daily patient care sessions, 18M+ FHIR R4 records.">
+<style>
+:root{--bg:#070b12;--bg2:#0b1220;--card:#0e1626;--line:#1c2a44;--txt:#e8eef7;--mut:#93a4bd;--acc:#22d3ee;--acc2:#2dd4bf;--acc3:#818cf8;--glow:rgba(34,211,238,.35)}
+[data-theme=light]{--bg:#f4f7fb;--bg2:#eaf0f8;--card:#fff;--line:#d7e1ef;--txt:#0d1626;--mut:#52637c;--glow:rgba(8,145,178,.25)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+.logo{font-weight:800;letter-spacing:.5px}.logo b{color:var(--acc)}
+nav .links{margin-left:auto;display:flex;gap:20px;font-size:14px}
+nav .links a{color:var(--mut)}nav .links a:hover{color:var(--acc)}
+@media(max-width:640px){nav .links{display:none}}
+#themeBtn{margin-left:auto;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer}
+@media(min-width:641px){#themeBtn{margin-left:0}}
+header{position:relative;padding:84px 0 40px;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.kicker{color:var(--acc2);font:600 13px ui-monospace,Menlo,monospace;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.02;margin:10px 0}
+h1 .grad{background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.title{font-size:clamp(18px,2.6vw,24px);font-weight:700}
+.tag{color:var(--mut);margin:14px 0 22px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 22px;border-radius:99px;font-weight:700;border:1px solid var(--line);color:var(--txt);transition:.25s}
+.btn.pri{background:linear-gradient(90deg,#0891b2,#0d9488);color:#fff;border:0;box-shadow:0 8px 30px var(--glow)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 34px var(--glow)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 8px;position:relative}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.stat b{font-size:30px;color:var(--acc);display:block}
+.stat span{font-size:13px;color:var(--mut)}
+.term{background:#050a13;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);font:13.5px/1.75 ui-monospace,Menlo,Consolas,monospace;color:#c9e7f5}
+.term .bar{display:flex;gap:7px;padding:11px 14px;background:#0b1424;border-bottom:1px solid var(--line)}
+.term .bar i{width:11px;height:11px;border-radius:50%}
+.term .body{padding:16px 18px;min-height:238px;white-space:pre-wrap}
+.term .p{color:#2dd4bf}.term .c{color:#818cf8}.term .o{color:#7d93b2}
+.cursor{display:inline-block;width:8px;height:15px;background:var(--acc);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.chips{position:relative;height:0}
+.chip{position:absolute;padding:5px 13px;border-radius:99px;border:1px solid var(--line);background:var(--card);font:600 12px ui-monospace,monospace;color:var(--acc);animation:float 6s ease-in-out infinite;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@keyframes float{50%{transform:translateY(-12px)}}
+.ticker{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:13px 0;margin-top:36px}
+.ticker .track{display:flex;gap:44px;width:max-content;animation:scroll 30s linear infinite;font:600 14px ui-monospace,monospace;color:var(--mut)}
+.ticker b{color:var(--acc)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:72px 0 8px}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:28px;max-width:70ch}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.pipe{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding:8px 2px 18px}
+.stage{flex:1;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center;cursor:pointer;transition:.25s;position:relative}
+.stage:hover,.stage.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 14px 36px var(--glow);transform:translateY(-4px)}
+.stage .ic{font-size:26px}.stage h3{font-size:15px;margin:8px 0 3px}.stage p{font-size:12.5px;color:var(--mut)}
+.arrow{align-self:center;padding:0 6px;color:var(--acc);font-weight:800;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3;transform:translateX(3px)}}
+.detail{background:var(--card);border:1px solid var(--acc);border-radius:16px;padding:24px;margin-top:6px}
+.detail h3{color:var(--acc);margin-bottom:8px}.detail p{color:var(--mut)}
+.detail .tags{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.tag2{font:600 12px ui-monospace,monospace;border:1px solid var(--line);border-radius:99px;padding:4px 11px;color:var(--acc2)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.fbtn{padding:8px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;font-weight:600}
+.fbtn.on{background:linear-gradient(90deg,#0891b2,#0d9488);color:#fff;border:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.3s;transform-style:preserve-3d}
+.card:hover{border-color:var(--acc);box-shadow:0 18px 44px var(--glow)}
+.card .when{font:600 12px ui-monospace,monospace;color:var(--acc2);letter-spacing:1px}
+.card h3{margin:6px 0 2px;font-size:19px}.card .co{color:var(--acc);font-weight:700}
+.card ul{margin:12px 0 0 18px;color:var(--mut);font-size:14.5px}
+.card li{margin:6px 0}.card li b{color:var(--txt)}
+.feat{margin-top:14px;border-left:3px solid var(--acc2);padding:10px 14px;background:var(--bg2);border-radius:0 12px 12px 0;font-size:14px;color:var(--mut)}
+.feat b{color:var(--acc2)}
+.search{width:100%;padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:15px;margin-bottom:20px}
+.skillcat h3{color:var(--acc);font-size:16px;margin-bottom:12px}
+.skillcat .tags{display:flex;gap:8px;flex-wrap:wrap}
+.hide{display:none!important}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;transition:.3s}
+.cert:hover{transform:translateY(-4px);box-shadow:0 16px 40px var(--glow);border-color:var(--acc2)}
+.cert .ic{font-size:32px}.cert h3{font-size:16px;margin-top:10px}
+form{display:grid;gap:14px;max-width:640px}
+input,textarea{padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:inherit}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:34px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+footer .r{margin-left:auto;display:flex;gap:18px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<div class="logo">sam<b>.</b>iqbal</div>
+<div class="links"><a href="#platform">Platform</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div>
+<button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
+</div></nav>
+
+<header>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="hero">
+<div>
+<div class="kicker">// Fresno, CA · Healthcare AI &amp; Data Systems</div>
+<h1>Sam <span class="grad">Iqbal</span></h1>
+<div class="title">Principal Platform &amp; Cloud Reliability Engineer</div>
+<p class="tag">I treat cloud infrastructure as a clinical instrument — where downtime impacts patient care and latency degrades real-time diagnostic reasoning. 9+ years building HIPAA/HITRUST-compliant Kubernetes platforms, dynamic GPU scheduling fabrics for clinical LLMs, and zero-leakage data pipelines.</p>
+<div class="btns">
+<a class="btn pri" href="#contact">Get in touch</a>
+<a class="btn" href="https://github.com/samiqbal-hub" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/Sam-iqbal" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<div class="term" aria-label="Terminal">
+<div class="bar"><i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i></div>
+<div class="body" id="termBody"></div>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b><span class="count" data-to="55000">0</span>+</b><span>daily patient care sessions</span></div>
+<div class="stat"><b><span class="count" data-to="18">0</span>M+</b><span>FHIR R4 patient records</span></div>
+<div class="stat"><b><span class="count" data-to="85">0</span>s</b><span>GPU model cold-start (was 14 min)</span></div>
+<div class="stat"><b><span class="count" data-to="35">0</span> min</b><span>deployment lead time (was 9 days)</span></div>
+</div>
+</div>
+<div class="ticker"><div class="track" id="ticker"></div></div>
+</header>
+
+<section id="platform"><div class="wrap reveal">
+<h2>The Platform, Live</h2>
+<p class="sub">The clinical AI inference platform I architect at Sword Health — click any stage to see how it works. Every number below is from production.</p>
+<div class="pipe" id="pipe"></div>
+<div class="detail" id="detail"></div>
+</div></section>
+
+<section id="experience"><div class="wrap reveal">
+<h2>Experience</h2>
+<p class="sub">PCI-DSS FinTech foundations to frontier healthcare AI. Filter by focus.</p>
+<div class="filters" id="filters"></div>
+<div class="grid" id="jobs"></div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+<h2>Capability Matrix</h2>
+<p class="sub">Search the stack — cloud, orchestration, clinical AI/MLOps, IaC, DevSecOps, telemetry.</p>
+<input class="search" id="skillSearch" type="search" placeholder="Search skills… try “Karpenter”, “FHIR”, “Vault”" aria-label="Search skills">
+<div class="grid" id="skillGrid"></div>
+</div></section>
+
+<section id="certs"><div class="wrap reveal">
+<h2>Certifications &amp; Education</h2>
+<p class="sub">Verified credentials.</p>
+<div class="certs">
+<div class="cert"><div class="ic">☁️</div><h3>AWS Certified Solutions Architect — Professional</h3></div>
+<div class="cert"><div class="ic">🚀</div><h3>AWS Certified DevOps Engineer — Professional</h3></div>
+<div class="cert"><div class="ic">⎈</div><h3>Certified Kubernetes Administrator (CKA)</h3></div>
+<div class="cert"><div class="ic">🏗️</div><h3>HashiCorp Certified: Terraform Associate</h3></div>
+<div class="cert"><div class="ic">🎓</div><h3>B.S. Computer Science</h3><p style="color:var(--mut)">University of the Punjab</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+<h2>Contact</h2>
+<p class="sub">Platform, reliability, or clinical AI infrastructure — let's talk. This form opens your mail app addressed to me.</p>
+<form id="cform">
+<input id="cname" placeholder="Your name" required>
+<input id="csub" placeholder="Subject" required>
+<textarea id="cmsg" rows="5" placeholder="Your message" required></textarea>
+<button class="btn pri" type="submit" style="justify-self:start">Send via email →</button>
+</form>
+</div></section>
+
+<footer><div class="wrap">
+<span>© <span id="yr"></span> Sam Iqbal · Fresno, CA</span>
+<div class="r">
+<a href="mailto:msiqbal.dev@gmail.com">msiqbal.dev@gmail.com</a>
+<a href="https://github.com/samiqbal-hub" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/Sam-iqbal" target="_blank" rel="noopener">LinkedIn</a>
+</div></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$("#yr").textContent=new Date().getFullYear();
+
+/* theme */
+const tb=$("#themeBtn");
+tb.onclick=()=>{const h=document.documentElement,d=h.dataset.theme==="dark";h.dataset.theme=d?"light":"dark";tb.textContent=d?"🌙 Dark":"☀ Light"};
+
+/* ticker */
+const stack=["Kubernetes","AWS EKS","Karpenter","Argo CD","Terraform","Istio","Cilium eBPF","Triton","vLLM","Kafka","Datadog","OpenTelemetry","Vault","Kyverno","Go","Python","FHIR R4","HIPAA"];
+$("#ticker").innerHTML=[...stack,...stack].map(s=>`<span><b>▸</b> ${s}</span>`).join("");
+
+/* floating chips */
+const chips=["EKS","GPU · MIG","GitOps","SLO 99.8%","eBPF","Zero-Trust"];
+chips.forEach((c,i)=>{const el=document.createElement("span");el.className="chip";el.textContent=c;
+el.style.cssText=`top:${90+i*64}px;${i%2?"right":"left"}:${2+(i*3)%9}%;animation-delay:${i*.7}s`;
+if(innerWidth>900)document.querySelector("header").appendChild(el)});
+
+/* terminal typing */
+const lines=[
+["p","$ ","c","kubectl get nodes -l gpu=true"],
+["o","","","NAME            STATUS   GPU-PARTITIONS   AGE"],
+["o","","","eks-gpu-7f9c    Ready    7x MIG slices    42d"],
+["p","$ ","c","argocd app sync clinical-inference"],
+["o","","","✓ 50+ repos synced · lead time 35m · roll-forward 99.8%"],
+["p","$ ","c","./cold-start --model clinical-llm"],
+["o","","","✓ ready in 85s (was 14m) · headroom 4.2x"],
+["p","$ ","c","whoami"],
+["o","","","sam-iqbal — principal platform & reliability"]];
+const term=$("#termBody");let li=0;
+function typeLine(){if(li>=lines.length){term.innerHTML+='<span class="cursor"></span>';return}
+const[a,pre,b,txt]=lines[li++];const row=document.createElement("div");
+row.innerHTML=`<span class="${a}">${pre}</span><span class="${b}"></span>`;term.appendChild(row);
+const span=row.lastChild;let i=0;const iv=setInterval(()=>{span.textContent=txt.slice(0,++i);
+if(i>=txt.length){clearInterval(iv);setTimeout(typeLine,txt.startsWith("✓")||txt.startsWith("NAME")||txt.startsWith("eks")||txt.startsWith("sam")?420:260)}},txt.length>40?9:22)}
+requestIdleCallback?requestIdleCallback(typeLine):setTimeout(typeLine,300);
+
+/* cluster canvas — light node graph with packets */
+const cv=$("#net"),ctx=cv.getContext("2d");let W,H,nodes=[],pk=[];
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;
+nodes=Array.from({length:Math.min(46,W/26)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*2+1.2}))}
+size();addEventListener("resize",size);
+let run=true;new IntersectionObserver(e=>run=e[0].isIntersecting).observe(cv);
+(function draw(){requestAnimationFrame(draw);if(!run||document.hidden)return;ctx.clearRect(0,0,W,H);
+for(const n of nodes){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1}
+for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+if(d<150){ctx.strokeStyle=`rgba(34,211,238,${(1-d/150)*.28})`;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}
+for(const n of nodes){ctx.fillStyle="#2dd4bf";ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,7);ctx.fill()}
+if(Math.random()<.06&&nodes.length>2){const a=nodes[Math.random()*nodes.length|0],b=nodes[Math.random()*nodes.length|0];pk.push({a,b,t:0})}
+pk=pk.filter(p=>p.t<1);for(const p of pk){p.t+=.02;const x=p.a.x+(p.b.x-p.a.x)*p.t,y=p.a.y+(p.b.y-p.a.y)*p.t;
+ctx.fillStyle="#f0abfc";ctx.beginPath();ctx.arc(x,y,2.6,0,7);ctx.fill()}})();
+
+/* count-up + reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");
+e.target.querySelectorAll?.(".count").forEach(c=>{const to=+c.dataset.to,t0=performance.now();
+(function tick(t){const p=Math.min((t-t0)/1400,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString();
+if(p<1)requestAnimationFrame(tick)})(t0)});io.unobserve(e.target)}),{threshold:.18});
+$$(".reveal,header").forEach(el=>io.observe(el));
+
+/* interactive platform pipeline */
+const stages=[
+{ic:"🌐",t:"Edge & Ingress",s:"150+ hospital networks",d:"Multi-account AWS platform serving an AI-native clinical care ecosystem — 55,000+ interactive patient care sessions daily across 150+ hospital networks, with WAF, Route 53 and zero-trust boundaries at the edge.",tags:["AWS","WAF","Route 53","Multi-account"]},
+{ic:"⎈",t:"Kubernetes Fabric",s:"EKS + Karpenter + MIG",d:"Elastic EKS clusters with Karpenter scheduler profiles for multi-instance GPU partitioning (MIG). Model cold-start provisioning cut from 14 minutes to 85 seconds, expanding daily concurrent inference headroom 4.2x.",tags:["EKS","Karpenter","MIG","Helm 3","Kustomize"]},
+{ic:"🧠",t:"Clinical LLM Inference",s:"Triton · vLLM · Kafka",d:"Production inference engine connecting EKS, Triton Inference Server and Kafka event buses to process clinical reasoning models under HIPAA constraints, with DCGM GPU telemetry and vector indices (Pinecone, pgvector).",tags:["Triton","vLLM","TensorRT-LLM","Kafka","pgvector"]},
+{ic:"🛡️",t:"Safe-Data Fabric",s:"18 PHI identifiers redacted",d:"Automated data-scrubbing sidecar in Go and Python detects and redacts 18 PHI identifiers in real time before caching or model logging — letting 65+ ML engineers load-test on production-scale telemetry with zero HIPAA exposure risk.",tags:["Go","Python","HIPAA","HITRUST CSF","ISO 27001"]},
+{ic:"🔁",t:"GitOps Delivery",s:"9 days → 35 minutes",d:"Argo CD multi-tenant GitOps consolidating 50+ repositories into automated pipelines. Deployment lead time down from 9 days to 35 minutes, emergency roll-forward success 99.8%, Kyverno + Trivy attestation enforcing zero-trust runtime policy.",tags:["Argo CD","Kyverno","Trivy","GitHub Actions"]},
+{ic:"📡",t:"Telemetry & SLOs",s:"eBPF · −22% overhead",d:"Real-time telemetry via Cilium eBPF and Datadog cut packet inspection overhead 22% and surfaces microservice bottlenecks. Executive SLO dashboards, DORA metrics, and SRE reviews across 8 product engineering squads.",tags:["Cilium eBPF","Datadog","OpenTelemetry","Grafana","SLO/SLI"]}];
+const pipe=$("#pipe"),detail=$("#detail");
+stages.forEach((s,i)=>{if(i)pipe.insertAdjacentHTML("beforeend",'<div class="arrow">→</div>');
+const el=document.createElement("div");el.className="stage"+(i===0?" on":"");el.tabIndex=0;
+el.innerHTML=`<div class="ic">${s.ic}</div><h3>${s.t}</h3><p>${s.s}</p>`;
+const show=()=>{$$(".stage").forEach(x=>x.classList.remove("on"));el.classList.add("on");
+detail.innerHTML=`<h3>${s.ic} ${s.t}</h3><p>${s.d}</p><div class="tags">${s.tags.map(t=>`<span class="tag2">${t}</span>`).join("")}</div>`};
+el.onclick=show;el.onkeydown=e=>{if(e.key==="Enter")show()};pipe.appendChild(el);if(i===0)show()});
+
+/* experience */
+const jobs=[
+{f:"ai",when:"MAR 2023 — PRESENT",t:"Principal Platform & Cloud Reliability Engineer",co:"Sword Health · AI Healthcare / Clinical AI",
+ pts:["Infrastructure reliability, compute strategy and security boundaries across <b>8 product engineering squads</b>","<b>55,000+</b> daily patient care sessions across <b>150+</b> hospital networks","GPU cold-start <b>14 min → 85 s</b>, inference headroom <b>4.2x</b> (Karpenter + MIG)","Deployment lead time <b>9 days → 35 min</b>, roll-forward success <b>99.8%</b>","Mentoring <b>12</b> mid/senior platform engineers"],
+ feat:"<b>Featured:</b> Clinical LLM Inference Gateway & Safe-Data Fabric — 18 PHI identifiers redacted in real time, zero HIPAA exposure for 65+ ML engineers."},
+{f:"health",when:"AUG 2021 — FEB 2023",t:"Senior SRE & Cloud Infrastructure Lead",co:"1upHealth · Digital Health & Interoperability",
+ pts:["FHIR R4 interoperability for <b>18M+</b> longitudinal patient records","Terraform/Terragrunt across <b>14 environments</b> — audit prep <b>3 weeks → 4 hours</b>","<b>70+</b> services migrated to EKS with Istio mTLS, network overhead <b>−19%</b>","Cross-region DR: audited <b>RTO &lt; 15 min</b>, <b>RPO &lt; 45 s</b>","LitmusChaos drills preventing open-enrollment outage cascades"],
+ feat:"<b>Featured:</b> Enterprise Secret Rotation & Zero-Trust Access Mesh — Vault dynamic roles for 120+ microservices, credential lifetime 90 days → 60 minutes."},
+{f:"health",when:"APR 2020 — JUL 2021",t:"DevOps Engineer",co:"1upHealth · Digital Health & Interoperability",
+ pts:["Delivery pipelines for <b>25+</b> microservices — integration runs <b>50 → 14 min</b>","Flyway schema versioning across PostgreSQL and MS SQL Server","Ingress, external DNS and cert-manager TLS automation","<b>25+</b> incident remediation playbooks documented"],
+ feat:"<b>Featured:</b> Ephemeral Preview Environments — PR-triggered namespaces with synthetic FHIR R4 payloads, defect escape rate −48%."},
+{f:"fintech",when:"JUN 2017 — MAR 2020",t:"Associate Cloud Infrastructure Engineer",co:"Plaid · FinTech Data Platform",
+ pts:["Financial API pipelines processing <b>350,000+</b> daily transactions, PCI-DSS Level 1","Image baking (Packer/Ansible/Terraform): patching <b>6 hours → 40 min</b>","Prometheus/Grafana telemetry eliminated <b>82%</b> of alert noise","Python/Bash resource daemons boosted cluster density <b>26%</b>"],
+ feat:"<b>Featured:</b> Sandboxed Multi-Tenant Runner — Docker + cgroups v2 isolation absorbing a 4x seasonal spike with zero manual intervention."}];
+const filters=[["all","All"],["ai","Clinical AI"],["health","Healthcare"],["fintech","FinTech"]];
+$("#filters").innerHTML=filters.map(([k,l],i)=>`<button class="fbtn${i===0?" on":""}" data-f="${k}">${l}</button>`).join("");
+$("#jobs").innerHTML=jobs.map(j=>`<article class="card" data-f="${j.f}"><div class="when">${j.when}</div><h3>${j.t}</h3><div class="co">${j.co}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join("")}</ul><div class="feat">${j.feat}</div></article>`).join("");
+$$(".fbtn").forEach(b=>b.onclick=()=>{$$(".fbtn").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+$$("#jobs .card").forEach(c=>c.classList.toggle("hide",b.dataset.f!=="all"&&c.dataset.f!==b.dataset.f))});
+
+/* card tilt */
+$$(".card").forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+c.style.transform=`perspective(900px) rotateX(${-y*5}deg) rotateY(${x*5}deg) translateY(-3px)`};
+c.onmouseleave=()=>c.style.transform=""});
+
+/* skills */
+const skills=[
+["Cloud & Hybrid Infrastructure",["AWS EKS","VPC","EC2","IAM","Aurora Global","S3","KMS","WAF","Route 53","Azure AKS","Key Vault","Azure Monitor","Hybrid Deployments"]],
+["Containerization & Orchestration",["Kubernetes","Multi-Cluster Federation","Karpenter","Docker","Helm 3","Argo CD","Kustomize","Istio Service Mesh","Cilium eBPF"]],
+["Clinical AI / MLOps Infrastructure",["Triton Inference Server","vLLM","TensorRT-LLM","NVIDIA DCGM","Pinecone","pgvector","Apache Kafka","Redis Enterprise","Aurora PostgreSQL","FHIR R4"]],
+["IaC & Governance",["Terraform","Terragrunt","OPA / Gatekeeper","Kyverno","Checkov","Ansible","Packer"]],
+["DevSecOps",["GitHub Actions","Azure DevOps","GitLab CI","HashiCorp Vault","AWS Secrets Manager","Trivy","Falco"]],
+["Telemetry & SRE",["Datadog","OpenTelemetry","Prometheus","Grafana","SigNoz","Jaeger","LitmusChaos","SLO/SLI Governance","DORA Metrics"]],
+["Programming & Automation",["Python","Go","Bash","PowerShell","TypeScript"]]];
+$("#skillGrid").innerHTML=skills.map(([c,items])=>`<div class="card skillcat" data-s="${(c+" "+items.join(" ")).toLowerCase()}"><h3>${c}</h3><div class="tags">${items.map(i=>`<span class="tag2">${i}</span>`).join("")}</div></div>`).join("");
+$("#skillSearch").oninput=e=>{const q=e.target.value.toLowerCase();
+$$(".skillcat").forEach(c=>{const hit=!q||c.dataset.s.includes(q);c.classList.toggle("hide",!hit);
+c.querySelectorAll(".tag2").forEach(t=>t.style.opacity=!q||t.textContent.toLowerCase().includes(q)?1:.35)})};
+
+/* contact */
+$("#cform").onsubmit=e=>{e.preventDefault();
+location.href=`mailto:msiqbal.dev@gmail.com?subject=${encodeURIComponent($("#csub").value)}&body=${encodeURIComponent($("#cmsg").value+"\n\n— "+$("#cname").value)}`};
+</script>
+</body>
+</html>
